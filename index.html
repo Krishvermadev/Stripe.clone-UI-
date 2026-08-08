@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stripe</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        /* color: white; */
+        font-family: "Inter", sans-serif;
+      }
+
+      body {
+        background-image: url(/visax-r9DV-EdDmWM-unsplash.jpg);
+        background-size: cover;
+        height: 100vh;
+        background-repeat: no-repeat;
+        color: white;
+      }
+      /* #main-nav {
+        /* padding: 30px 30px 20px 30px; */
+      */
+        /* background-color: red; */
+      
+      #stripe {
+        font-size: 25px;
+        font-weight: 600;
+        color: rgb(213, 10, 10);
+      }
+      #box-2 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+      }
+      #box-2 button {
+        font-size: 15px;
+        font-weight: 400;
+        cursor: pointer;
+        border: none;
+        border-radius: 5px;
+      }
+      #nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+        /* height: 100px; */
+        gap: 20px;
+        height: 10px;
+        padding: 25px;
+        margin: 10px;
+      }
+      #box-1 {
+        display: flex;
+
+        /* margin: 0;
+padding: 0; */
+        gap: 20px;
+        align-items: center;
+      }
+      #con {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        /* background-color: #4032C8; */
+        gap: 40px;
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+      }
+      #btn-1 {
+        background-color: white;
+        color: #080807;
+        width: 80px;
+        transition: all 0.2s ease;
+
+        height: 40px;
+      }
+      #btn-2 {
+        background-color: #4032c8;
+        color: white;
+        width: 120px;
+        height: 40px;
+      }
+      #con li a {
+        text-decoration: none;
+        color: white;
+      }
+      #btn-1:hover {
+        background-color: #4032c8;
+        /* transform: 5px 5px 20px; */
+        border: #fcfcfc solid 1px;
+        translate: 5px 5px 20px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+      }
+      #btn-2:hover {
+        background-color: #ebebf4;
+        /* transform: 5px 5px 20px; */
+        border: #fcfcfc solid 1px;
+        /* translate: 5px 5px 20px; */
+
+        transform: translateX(3px);
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+        color: black;
+      }
+      /* #box-2 button:hover{
+        transform: translateY(-3px);
+      } */
+      #nav:hover {
+        /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3); */
+
+        background-color: rgba(0, 0, 0, 0.3);
+        transition: 0.3s;
+      }
+      #con li:hover {
+        cursor: pointer;
+        transform: translateY(2px);
+      }
+      #stripe {
+        font-size: 24px;
+        cursor: pointer;
+        /* background-color: #4032c8; */
+      }
+      #main {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        /* background-color: #4032C8; */
+        padding: 80px;
+        gap: 20px;
+      }
+      #pa p {
+        font-size: 35px;
+      }
+      #p-2 {
+        /* line-height:0.8px; */
+        max-width: 730px;
+        color: #40668d;
+      }
+      #s {
+        color: #40668d;
+      }
+      #lb {
+        width: 180px;
+        border-radius: 5px;
+        height: 45px;
+        cursor: pointer;
+        background-color: #4032c8;
+        text-align: center;
+        border: none;
+        color: white;
+        font-weight: bolder;
+        font-size: 15px;
+      }
+      #lb:hover {
+        background-color: #1e156c;
+      }
+      h5 {
+        margin-bottom: 30px;
+      }
+      #sp {
+        color: #40668d;
+      }
+      #icon a{
+        flex:0 0 5rem
+      }
+      .icon {
+        display: flex;
+        justify-content: space-evenly;
+        animation: spin 10s linear infinite;
+      }
+      @keyframes spin {
+    from{
+        translate:0;
+    }
+    to{
+        translate:-100%;
+    }
+}
+    </style>
+  </head>
+
+  <body>
+    <nav id="main-nav">
+      <div id="nav">
+        <div id="box-1">
+          <h2 id="stripe">Stripe</h2>
+          <ul id="con">
+            <li><a href="#">Product</a></li>
+            <li><a href="#">Solution</a></li>
+            <li><a href="#">Developers</a></li>
+            <li><a href="#">Resources</a></li>
+            <li><a href="#">Pricing</a></li>
+          </ul>
+        </div>
+        <div id="box-2">
+          <button id="btn-1">Sign in</button
+          ><button id="btn-2">Contact Sales</button>
+        </div>
+      </div>
+    </nav>
+    <hr />
+    <main>
+      <section id="main">
+        <div>
+          <h5>Global GDP running on Stripe <span id="s">129387329%</span></h5>
+        </div>
+        <div id="pa">
+          <p>
+            Financial infrastructure to grow your reve<span id="sp">nue.</span>
+          </p>
+          <p id="p-2">
+            Accept payments, offer financial services and implement custom
+            revenue models – from your first transaction to your billionth.
+          </p>
+        </div>
+        <button id="lb">Request an invite</button>
+      </section>
+    </main>
+    <hr />
+    <footer>
+      <div class="icon">
+        <a href="https://www.google.com/"
+          ><img
+            src="./google-play-svgrepo-com.svg"
+            alt="Google-play"
+            height="60px"
+            width="60px"
+        /></a>
+        <a href="https://www.amazon.in/"
+          ><img
+            src="./amazon-2-logo-svgrepo-com.svg"
+            alt="amazon"
+            height="60px"
+            width="60px"
+        /></a>
+        <a href="https://www.microsoft.com"
+          ><img
+            src="./microsoft-svgrepo-com.svg"
+            alt="microsoft"
+            height="60px"
+            width="60px"
+        /></a>
+        <a href="https://www.salesforce.com"
+          ><img
+            src="./salesforce-svgrepo-com.svg"
+            alt="salesforce"
+            height="60px"
+            width="60px"
+        /></a>
+        <a href="https://www.udemy.com"
+          ><img
+            src="./udemy-svgrepo-com.svg"
+            alt="udemy"
+            height="60px"
+            width="60px"
+        /></a>
+      </div>
+      
+    </footer>
+  </body>
+</html>
